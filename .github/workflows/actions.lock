@@ -13,7 +13,7 @@ workflows:
         - 'advanced-security/maven-dependency-submission-action@v6'
         - 'jdx/mise-action@v5'
     '.github/workflows/release-drafter.yml':
-        - 'release-drafter/release-drafter@v7'
+        - 'release-drafter/release-drafter@v8'
     '.github/workflows/release-note.yml': []
 dependencies:
     'actions/cache@v6':
@@ -46,8 +46,8 @@ dependencies:
         commit: 'sha1-924e7c586e33d7d4bae9c14e26c5d22e2beb6e78'
         owner_id: 216188
         repo_id: 738284564
-    'release-drafter/release-drafter@v7':
-        ref: 'v7'
-        commit: 'sha1-d1a19e60e81a7e650d00a7de9277f87e439117ea'
+    'release-drafter/release-drafter@v8':
+        ref: 'v8'
+        commit: 'sha1-219950ee989b0cc9e6515de35a006bb6686309b7'
         owner_id: 58292376
         repo_id: 139022359
